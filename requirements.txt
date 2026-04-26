@@ -1,0 +1,28 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+gunicorn==22.0.0
+
+# LangChain ecosystem (aligned versions)
+langchain==0.3.28
+langchain-openai==0.3.35
+langchain-community==0.3.27
+
+# Vector DB
+chromadb==0.5.0
+
+# OpenAI (must be newer)
+openai>=1.104.2,<2.0.0
+
+# Database
+sqlalchemy==2.0.30
+
+# Pydantic (compatible range)
+pydantic>=2.7.4,<3.0.0
+pydantic-settings>=2.4.0,<3.0.0
+
+# Utilities
+python-dotenv==1.0.1
+PyYAML==6.0.1
+pandas==2.2.2
+requests==2.32.2
+tiktoken==0.7.0
